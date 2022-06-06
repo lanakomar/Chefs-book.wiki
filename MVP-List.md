@@ -16,7 +16,7 @@
 * Logged-in user can delete recipes from their recipe box 
 
 ## 4. Notes (comments) for recipe (CRUD)
-* Logged-in user can leave notes on the recipe's page (notes can be public and private)
+* Logged-in user can leave notes on the recipe's page
 * Logged-in user can edit their own notes on the recipe's page
 * Logged-in user can delete their notes on the recipe's page
 
