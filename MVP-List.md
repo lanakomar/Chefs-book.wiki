@@ -20,14 +20,16 @@
 * Logged-in user can edit their own notes on the recipe's page
 * Logged-in user can delete their notes on the recipe's page
 
-## 5. Grocery List (CRD)
-* Logged-in user can add ingredients for a specific recipe to the shopping list
-* Logged-in user can delete ingredients from the shopping list (item by item or the ingredients for the whole recipe)
+## 5. Hosting on Heroku
 
-## 6. Hosting on Heroku
-
-## 7. Production README
+## 6. Production README
 
 # Bonus 
+
 ## Search recipes by ingredient inside Recipe box
+
 ## Meal Categories (breakfast, lunch, dinner, soup, dessert, etc.)
+
+## Grocery List (CRD)
+* Logged-in user can add ingredients for a specific recipe to the shopping list
+* Logged-in user can delete ingredients from the shopping list (item by item or the ingredients for the whole recipe)
