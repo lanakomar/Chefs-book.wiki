@@ -29,5 +29,5 @@
 ## 7. Production README
 
 # Bonus 
-## Search recipes by ingredient
+## Search recipes by ingredient inside Recipe box
 ## Meal Categories (breakfast, lunch, dinner, soup, dessert, etc.)
