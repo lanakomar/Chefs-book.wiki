@@ -60,8 +60,8 @@ As an unregistered user, I want to be able to see the sign up links, login links
 -   Acceptance Criteria:
     -   [ ] A button appears in the navigation for Log In (only when not already logged in)
     -   [ ] When clicking the button a modal login form is shown.
-        -   [ ] The form contains clearly labeled fields: email address/username, password
-        -   [ ] The form contains clear labeled fields: email address/username, password
+        -   [ ] The form contains clearly labeled fields: email address, password
+        -   [ ] The form contains clear labeled fields: email address, password
         -   [ ] The form has a "Log In" button
         -   [ ] The form has a "Cancel" button that closes the modal without logging in.
     -   [ ] After filling out the form with username/email address and password and clicking a Login button the user is logged in.
