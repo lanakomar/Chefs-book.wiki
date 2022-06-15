@@ -24,16 +24,16 @@ As an unregistered user, I want to be able to see the sign up links, login links
   - so that I can easily navigate around the website
 
 -   Acceptance Criteria:
-    -   [ ] At the top left corner of the page, there should be logo, that could take me to the home page, and a search bar. On the right side there should be Signup/Login buttons
+    -   [ ] At the top left corner of the page, there should be logo, that could take me to the home page. On the right side there should be Signup/Login buttons
         -   [ ] As an unregistered and unauthorized user: a Log In button, a signup button and a demo button.
         -   [ ] As a registered and authorized user: The username displayed, and a Log Out button.
 
-### Link to About Page on the Home Page
+### About Section on the Home Page
 
 -   As a Developer, I want to display links to my GitHub and LinkedIn profiles...
     -   so that prospective hiring managers can learn more about me after looking at my project.
 -   Acceptance Criteria:
-    -   [ ] There's a link to an about page containing creator's LinkedIn and GitHub profiles on the homepage of the application.
+    -   [ ] There're links to creator's LinkedIn and GitHub profiles on the homepage of the application.
 
 ### Sign Up
 
@@ -48,7 +48,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
         -   [ ] There is also a "Cancel" button that closes the modal
     -   [ ] After filling out the form and clicking a Submit button an account is created.
     -   [ ] The user is redirected to the home page after a successful account creation.
-    -   [ ] The username will display if the logged in user in the upper right hand corner of the navbar.
+    -   [ ] The profile buttons (Grocery List, Recipe Box and a small gear with logout button ) will be displayed for the logged in user in the right part of tne navbar.
     -   [ ] If the form was submitted with invalid data, the form should re-render with error messages and pre-populated fields excluding password and confirmed password.
         -   [ ] If an email address or username is already in use, proper error message is shown on the Signup form
 
@@ -67,7 +67,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
     -   [ ] After filling out the form with username/email address and password and clicking a Login button the user is logged in.
     -   [ ] The user is redirected to the homepage after logging in.
     -   [ ] The user can visually identify they’ve been logged in by changed content displayed in the navigation bar.
-        -   [ ] The signup and log-in buttons will no longer be visible. Grocery List, Recipe box and gear icon (there is a dropdown menu with link to user's profile and Logout button) are visible.
+        -   [ ] The signup and log-in buttons will no longer be visible. Grocery List, Recipe box and gear icon (there is a dropdown menu with Logout button) are visible.
     -   [ ] If the form was submitted with invalid data, the form should re-render with error messages.
 
 ### Logout Functionality Complete
@@ -76,7 +76,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
     -   so I can keep my information secure after I am finished using the website 
 
 -   Acceptance Criteria:
-    -   [ ] A link/button appears in the navigation for Log Out (only when logged in)
+    -   [ ] A link/button appears in the navigation(in the dropdown under the gear icon) for Log Out (only when logged in)
         -   [ ] The navbar is correctly displayed on all page views of the website 
     -   [ ] When clicking this button the session ends and the user is logged out.
         -   [ ] After logging out, the user should be redirected to the home page.
@@ -112,7 +112,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
 
 - Acceptance Criteria:
   - [ ] Clicking on the recipe redirects user to the single recipe page
-  - [ ] The name of the dish, photo (if existing), required ingredients and steps to prepare are shown.
+  - [ ] The name of the dish, photo, required ingredients and steps to prepare are shown.
   - [ ] Under the preparation steps there is a block with an input box for notes and all recipe's notes 
 
 
@@ -120,13 +120,13 @@ As an unregistered user, I want to be able to see the sign up links, login links
 
 ### `READ` List of user's recipes
 
-- As a logged in user I want to be see all saved recipes
+- As a logged in user I want to be see all my recipes
   - so I can easily choose what to cook for the next meal.
 
 - Acceptance Criteria:
-  - [ ] In the Recipe box there are 2 sections: Custom Recipes and Saved Recipes
-  - [ ] Inside Custom recipes - all the custom recipes created by user are shown
-  - [ ] Inside Saved recipes - all the saved recipes from the app are shown
+  - [ ] Clicking to the Your Recipe Box button takes the user to the Recipe Box page
+  - [ ] All the custom recipes created by user are shown
+  - [ ] Clicking on the recipe image is taking to the single recipe page.
 
 ### `CREATE` Add a custom recipe
 
@@ -135,7 +135,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
 
 - Acceptance Criteria:
   - [ ] Under the navigation bar there should be a button ("+Add Custom Recipe").
-  - [ ] After clicking on the button the the modal with input fields for ingredients and instructions is shown.
+  - [ ] After clicking on the button the the modal with input fields for the new recipe is shown.
   - [ ] There are a Submit and Cancel buttons on the form.
   - [ ] After successful submission new recipe is created and is listed on the Recipe box page.
   - [ ] Cancel button closes the form without creating new recipe
@@ -146,7 +146,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
   - so I could easily adjust ingredients/instructions for a recipe in order to have only 'working' recipes in my cookbook
 
 - Acceptance Criteria:
-  - [ ] Under each Custom recipe there should be Edit button
+  - [ ] On each Custom recipe card there should be Edit button (pencil and note icon)
   - [ ] Clicking the button will trigger the pre-populated modal for editing recipe to show up
   - [ ] There are Edit and Cancel buttons on the form
   - [ ] Clicking Edit button updates the recipe, clicking Cancel button closes the modal without changing the data.
@@ -157,10 +157,10 @@ As an unregistered user, I want to be able to see the sign up links, login links
   - so I don't store the recipes I tried and didn't like
 
 - Acceptance Criteria:
-  - [ ] Under each recipe there is a Delete button
+  - [ ] In the top right corner there is a small "x" icon that is a Delete button.
   - [ ] After clicking the Delete button  confirmation modal is shown.
-  - [ ] On the confirmation modal there are buttons Confirm and Cancel.
-  - [ ] Clicking The Confirm button removes the recipe from the Recipe box (for Custom recipes from the database as well)
+  - [ ] On the confirmation modal there are buttons Delete and Cancel.
+  - [ ] Clicking The Delete button removes the recipe from the Recipe box.
   - [ ] Clicking Cancel Button closes the modal without deleting recipe.
 
 # 3) Notes
@@ -190,10 +190,10 @@ As an unregistered user, I want to be able to see the sign up links, login links
 
 - Acceptance Criteria:
   - [ ] There is a pencil icon on the note, where the logged-in user is the author
-  - [ ] Clicking the pencil brings up a pre-populated modal for editing a note
-  - [ ] There are Edit and Cancel buttons on the modal
+  - [ ] Clicking the pencil brings user to a pre-populated input for editing a note
+  - [ ] There are Edit and Cancel buttons
   - [ ] Clicking Edit button updates the note
-  - [ ] Clicking Cancel button closes the modal without modifying data
+  - [ ] Clicking Cancel button deletes the text from the input field without modifying Note data
 
 ### `DELETE` Delete a note
 
