@@ -14,13 +14,15 @@
 
 ## Users
 `/api/users`
-- `GET /<int:id>` - return user's info
 - `POST /<int:id>/recipes` - create a recipe
+- `POST /<int:id>/groceries` - add item/items to the Grocery list
+- `DELETE /<int:id>/groceries` - delete item/items to the Grocery list
 ***
 
 ## Recipes
 `/api/recipes`
-- `GET /` - return 24 newest recipes from the database
+- `GET /` - return all recipes from the database
+- `GET /<int:id>` - return one recipe
 - `PUT /<int:id>` - update a recipe
 - `DELETE /<int:id>` - delete a recipe
 - `/<int:id>/notes` - create a note for a recipe
