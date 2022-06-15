@@ -113,6 +113,7 @@ As an unregistered user, I want to be able to see the sign up links, login links
 - Acceptance Criteria:
   - [ ] Clicking on the recipe redirects user to the single recipe page
   - [ ] The name of the dish, photo, required ingredients and steps to prepare are shown.
+  - [ ] Under the ingredients list there is a button "Add to grocery list" to add all the ingredients to the grocery list
   - [ ] Under the preparation steps there is a block with an input box for notes and all recipe's notes 
 
 
@@ -207,3 +208,34 @@ As an unregistered user, I want to be able to see the sign up links, login links
   - [ ] Clicking The Confirm button removes the note from the list of notes
   - [ ] Clicking Cancel Button closes the modal without deleting recipe.
 
+# 4) Grocery List
+
+### `READ` Display user's Grocery List
+
+- As a logged-in user I want to see recipe's ingredients in my grocery list..
+  - so I could check if I have all the necessary items in the fridge to cook a nice meal
+
+- Acceptance Criteria:
+  - [ ] There is a button in the nav bar Saying "Grocery List"
+  - [ ] Clicking the "Grocery List" brings up a modal with user's grocery list 
+  - [ ] All items in the grocery list organized by recipes. There is a recipe name with small arrow icon. Clicking icon shows the recipe ingredients.
+
+### `CREATE` Add items to the Grocery List
+
+- As a logged-in user I want to add recipe's ingredients to my grocery list
+  - so I could buy all the necessary items before cooking the delicious meal
+
+- Acceptance Criteria:
+  - [ ] On the single recipe page there is a button "Add to the Grocery list"
+  - [ ] Clicking on the button adds all the ingredients to the Grocery List 
+  - [ ] After the adding the button disappears. The "In the Grocery List" sentence is shown. 
+
+### `DELETE` Delete items from Grocery List
+- As a logged in user I want to delete items from my grocery list (in bulk or item by item)
+  - so my list would show only ingredients that I don't have at home and really need to buy.
+
+- Acceptance Criteria:
+  - [ ] Next to the recipe title there is a 'Remove" button. that deletes the ingredients for the given recipe.
+  - [ ] On the left to the name there is a "v" icon that brings all the ingredients for the given recipe.
+  - [ ] Next to each ingredient there is an "x" icon. Clicking the icon removes ingredient from the Grocery list.
+  - [ ] If all the ingredients from the recipe is deleted the recipe title is gone from the grocery list.
